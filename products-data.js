@@ -22,10 +22,10 @@ const productsDatabase = [
             "Made from 100% Recycled Polyester"
         ],
         images: [
-            "./images/Latest_Kits/Barca/barca.jpg",
-            "./images/Latest_Kits/Barca/barca2.jpg",
-            "./images/Latest_Kits/Barca/barca.jpg",
-            "./images/Latest_Kits/Barca/barca2.jpg"
+            "./images/Latest_Kits/Barca/Barca.jpg",
+            "./images/Latest_Kits/Barca/Barca2.jpg",
+            "./images/Latest_Kits/Barca/Barca.jpg",
+            "./images/Latest_Kits/Barca/Barca2.jpg"
         ]
     },
     {
