@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Jerseology</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">JERSEOLOGY</a></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#shop" class="nav-link">Shop</a></li>
+                <li><a href="hoodies.html" class="nav-link">Hoodies</a></li>
+                <li><a href="retro.html" class="nav-link">Retro Jerseys</a></li>
+                <li><a href="tracksuits.html" class="nav-link">Track Suits</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Details Section -->
+    <section class="product-detail-section">
+        <div class="container">
+            <div class="product-detail-grid">
+                <!-- Product Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="mainImage" src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800&q=80" alt="Product">
+                    </div>
+                    <div class="thumbnail-gallery">
+                        <img class="thumbnail active" src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=200&q=80" alt="View 1">
+                        <img class="thumbnail" src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=200&q=80" alt="View 2">
+                        <img class="thumbnail" src="https://images.unsplash.com/photo-1522778526097-83b57591c86c?w=200&q=80" alt="View 3">
+                        <img class="thumbnail" src="https://images.unsplash.com/photo-1551958219-acbc608c6377?w=200&q=80" alt="View 4">
+                    </div>
+                </div>
+
+                <!-- Product Information -->
+                <div class="product-info">
+                    <div class="product-breadcrumb">
+                        <a href="index.html">Home</a> / <a href="index.html#shop">Shop</a> / <span id="productClub">Barcelona FC</span>
+                    </div>
+                    
+                    <h1 class="product-title" id="productTitle">Barcelona FC Home Jersey 2025/26</h1>
+                    
+                    <div class="product-price">
+                        <span class="current-price" id="productPrice">$89.99</span>
+                        <span class="original-price" id="productOriginalPrice">$109.99</span>
+                    </div>
+
+                    <div class="product-rating">
+                        <div class="stars">★★★★★</div>
+                        <span class="rating-text">(4.8 / 127 reviews)</span>
+                    </div>
+
+                    <div class="product-description">
+                        <p id="productDescription">Experience the legendary Blaugrana with this authentic Barcelona home jersey. Featuring advanced moisture-wicking technology and the iconic red and blue stripes, this jersey represents over a century of footballing excellence. Made with 100% recycled polyester as part of our commitment to sustainability.</p>
+                    </div>
+
+                    <!-- Size Selector -->
+                    <div class="size-selector">
+                        <label>Select Size:</label>
+                        <div class="size-options">
+                            <button class="size-option" data-size="S">S</button>
+                            <button class="size-option" data-size="M">M</button>
+                            <button class="size-option active" data-size="L">L</button>
+                            <button class="size-option" data-size="XL">XL</button>
+                            <button class="size-option" data-size="XXL">XXL</button>
+                        </div>
+                        <a href="index.html#size-guide" class="size-guide-link">View Size Guide</a>
+                    </div>
+
+                    <!-- Quantity Selector -->
+                    <div class="quantity-selector">
+                        <label>Quantity:</label>
+                        <div class="quantity-controls">
+                            <button class="qty-btn" id="decreaseQty">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10" readonly>
+                            <button class="qty-btn" id="increaseQty">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Add to Cart Button -->
+                    <button class="add-to-cart-btn" id="addToCartBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        Add to Cart
+                    </button>
+
+                    <!-- Product Features -->
+                    <div class="product-features">
+                        <div class="feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path>
+                            </svg>
+                            <span>100% Authentic</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                            <span>Free Shipping Over $100</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 4 23 10 17 10"></polyline>
+                                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                            </svg>
+                            <span>30 Day Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Size Chart Section -->
+            <div class="product-size-chart">
+                <h3>Detailed Size Chart</h3>
+                <div class="size-chart-wrapper">
+                    <table class="size-chart-table">
+                        <thead>
+                            <tr>
+                                <th>Size</th>
+                                <th>Chest (cm)</th>
+                                <th>Length (cm)</th>
+                                <th>Sleeve (cm)</th>
+                                <th>Shoulder (cm)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>S</strong></td>
+                                <td>88-96</td>
+                                <td>69</td>
+                                <td>19</td>
+                                <td>44</td>
+                            </tr>
+                            <tr>
+                                <td><strong>M</strong></td>
+                                <td>96-104</td>
+                                <td>72</td>
+                                <td>20</td>
+                                <td>46</td>
+                            </tr>
+                            <tr>
+                                <td><strong>L</strong></td>
+                                <td>104-112</td>
+                                <td>75</td>
+                                <td>21</td>
+                                <td>48</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XL</strong></td>
+                                <td>112-124</td>
+                                <td>78</td>
+                                <td>22</td>
+                                <td>50</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XXL</strong></td>
+                                <td>124-136</td>
+                                <td>81</td>
+                                <td>23</td>
+                                <td>52</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>JERSEOLOGY</h3>
+                    <p>Premium football kits worldwide</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Shop</h4>
+                        <a href="index.html#shop">All Jerseys</a>
+                        <a href="index.html#collections">Collections</a>
+                        <a href="index.html#size-guide">Size Guide</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="index.html#contact">Contact</a>
+                        <a href="#">Shipping</a>
+                        <a href="#">Returns</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Follow</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jerseology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

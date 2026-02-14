@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerseology - Premium Football Kits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">JERSEOLOGY</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#shop" class="nav-link">Shop</a></li>
+                <li><a href="hoodies.html" class="nav-link">Hoodies</a></li>
+                <li><a href="retro.html" class="nav-link">Retro Jerseys</a></li>
+                <li><a href="tracksuits.html" class="nav-link">Track Suits</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel Section -->
+    <section class="hero-carousel" id="home">
+        <div class="carousel-container">
+            <!-- Slide 1 - Juventus -->
+            <div class="carousel-slide active" data-club="juventus">
+                <div class="slide-background"></div>
+                <div class="club-name-huge">JUVENTUS</div>
+                <div class="club-name-vertical">JUVENTUS FC</div>
+                
+                <!-- Left side - Jersey on dark background -->
+                <div class="jersey-display">
+                    <img src="./images/Landing_Page/Juventus/Juventus-Photoroom.png" alt="Juventus Jersey" class="jersey-image">
+                </div>
+                
+                <!-- Right side - Info on light background -->
+                <div class="slide-info">
+                    <div class="info-header">
+                        <span class="club-rank">2</span>
+                        <span class="club-label">World Ranking</span>
+                    </div>
+                    <div class="info-details">
+                        <div class="detail-item">
+                            <span class="detail-label">1896</span>
+                            <span class="detail-value">Club Founded</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Italy</span>
+                            <span class="detail-value">Country</span>
+                        </div>
+                    </div>
+                    <div class="slide-description">
+                        <h3>2017-18 HOME KIT JERSEY</h3>
+                        <p>The Old Lady's iconic black and white stripes. A symbol of Italian football excellence and championship heritage.</p>
+                    </div>
+                    <div class="slide-preview">
+                        <img src="./images/Landing_Page/Juventus/Juventus_Team1.png" alt="Match Preview">
+                        <img src="./images/Landing_Page/Juventus/Juventus_Team2.png" alt="Match Preview 2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 - Chelsea -->
+            <div class="carousel-slide" data-club="chelsea">
+                <div class="slide-background"></div>
+                <div class="club-name-huge">CHELSEA</div>
+                <div class="club-name-vertical">CHELSEA FC</div>
+                
+                <div class="jersey-display">
+                    <img src="./images/Landing_Page/Chelsea/cfc-25-26-home-kit 17-Photoroom.png" alt="Chelsea Jersey" class="jersey-image">
+                </div>
+                
+                <div class="slide-info">
+                    <div class="info-header">
+                        <span class="club-rank">5</span>
+                        <span class="club-label">World Ranking</span>
+                    </div>
+                    <div class="info-details">
+                        <div class="detail-item">
+                            <span class="detail-label">1905</span>
+                            <span class="detail-value">Club Founded</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">England</span>
+                            <span class="detail-value">Country</span>
+                        </div>
+                    </div>
+                    <div class="slide-description">
+                        <h3>2025-26 HOME KIT JERSEY</h3>
+                        <p>The pride of London. Royal blue tradition meets modern performance innovation in every thread.</p>
+                    </div>
+                    <div class="slide-preview">
+                        <img src="./images/Landing_Page/Chelsea/Chelsea_Team1.png" alt="Match Preview">
+                        <img src="./images/Landing_Page/Chelsea/Chelsea_Team2.png" alt="Match Preview 2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 - Barcelona -->
+            <div class="carousel-slide" data-club="barcelona">
+                <div class="slide-background"></div>
+                <div class="club-name-huge">BARCELONA</div>
+                <div class="club-name-vertical">BARCELONA FC</div>
+                
+                <div class="jersey-display">
+                    <img src="./images/Landing_Page/Barcelona/barcelona-Photoroom.png" alt="Barcelona Jersey" class="jersey-image">
+                </div>
+                
+                <div class="slide-info">
+                    <div class="info-header">
+                        <span class="club-rank">1</span>
+                        <span class="club-label">World Ranking</span>
+                    </div>
+                    <div class="info-details">
+                        <div class="detail-item">
+                            <span class="detail-label">1899</span>
+                            <span class="detail-value">Club Founded</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Spain</span>
+                            <span class="detail-value">Country</span>
+                        </div>
+                    </div>
+                    <div class="slide-description">
+                        <h3>2018-19 HOME KIT JERSEY</h3>
+                        <p>Més que un club. The legendary Blaugrana stripes representing Catalan pride and beautiful football.</p>
+                    </div>
+                    <div class="slide-preview">
+                        <img src="./images/Landing_Page/Barcelona/Barca_Team1.png" alt="Match Preview">
+                        <img src="./images/Landing_Page/Barcelona/Barca_Team2.png" alt="Match Preview 2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 - Real Madrid -->
+            <div class="carousel-slide" data-club="real-madrid">
+                <div class="slide-background"></div>
+                <div class="club-name-huge">MADRID</div>
+                <div class="club-name-vertical">REAL MADRID</div>
+                
+                <div class="jersey-display">
+                    <img src="./images/Landing_Page/Real_Madrid/RealMadrid-Photoroom.png" alt="Real Madrid Jersey" class="jersey-image">
+                </div>
+                
+                <div class="slide-info">
+                    <div class="info-header">
+                        <span class="club-rank">3</span>
+                        <span class="club-label">World Ranking</span>
+                    </div>
+                    <div class="info-details">
+                        <div class="detail-item">
+                            <span class="detail-label">1902</span>
+                            <span class="detail-value">Club Founded</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Spain</span>
+                            <span class="detail-value">Country</span>
+                        </div>
+                    </div>
+                    <div class="slide-description">
+                        <h3>2025-26 HOME KIT JERSEY</h3>
+                        <p>Los Blancos. The most successful club in history. Pure white excellence and Champions League royalty.</p>
+                    </div>
+                    <div class="slide-preview">
+                        <img src="./images/Landing_Page/Real_Madrid/Real_Team1.png" alt="Match Preview">
+                        <img src="./images/Landing_Page/Real_Madrid/Real_Team2.png" alt="Match Preview 2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5 - Bayern Munich -->
+            <div class="carousel-slide" data-club="bayern">
+                <div class="slide-background"></div>
+                <div class="club-name-huge">BAYERN</div>
+                <div class="club-name-vertical">BAYERN MUNICH</div>
+                
+                <div class="jersey-display">
+                    <img src="./images/Landing_Page/Bayern/bayern-25-26-home-kit 9-Photoroom.png" alt="Bayern Munich Jersey" class="jersey-image">
+                </div>
+                
+                <div class="slide-info">
+                    <div class="info-header">
+                        <span class="club-rank">4</span>
+                        <span class="club-label">World Ranking</span>
+                    </div>
+                    <div class="info-details">
+                        <div class="detail-item">
+                            <span class="detail-label">1900</span>
+                            <span class="detail-value">Club Founded</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Germany</span>
+                            <span class="detail-value">Country</span>
+                        </div>
+                    </div>
+                    <div class="slide-description">
+                        <h3>2025-26 HOME KIT JERSEY</h3>
+                        <p>Der FCB. Bavarian power and precision. Dominant red tradition with unmatched Bundesliga supremacy.</p>
+                    </div>
+                    <div class="slide-preview">
+                        <img src="./images/Landing_Page/Bayern/Bayern_Image1.png" alt="Match Preview">
+                        <img src="./images/Landing_Page/Bayern/Bayern_image2.png" alt="Match Preview 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-control prev" id="prevSlide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <button class="carousel-control next" id="nextSlide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+            <button class="indicator active" data-slide="0"></button>
+            <button class="indicator" data-slide="1"></button>
+            <button class="indicator" data-slide="2"></button>
+            <button class="indicator" data-slide="3"></button>
+            <button class="indicator" data-slide="4"></button>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- League Logo Scroller -->
+    <section class="league-scroller">
+        <div class="scroller-track">
+            <div class="scroller-content">
+                <div class="league-logo">PREMIER LEAGUE</div>
+                <div class="league-logo">LA LIGA</div>
+                <div class="league-logo">BUNDESLIGA</div>
+                <div class="league-logo">SERIE A</div>
+                <div class="league-logo">LIGUE 1</div>
+                <div class="league-logo">CHAMPIONS LEAGUE</div>
+                <div class="league-logo">EUROPA LEAGUE</div>
+                <!-- Duplicate for infinite scroll -->
+                <div class="league-logo">PREMIER LEAGUE</div>
+                <div class="league-logo">LA LIGA</div>
+                <div class="league-logo">BUNDESLIGA</div>
+                <div class="league-logo">SERIE A</div>
+                <div class="league-logo">LIGUE 1</div>
+                <div class="league-logo">CHAMPIONS LEAGUE</div>
+                <div class="league-logo">EUROPA LEAGUE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Jerseology</h2>
+            <div class="about-content">
+                <p>We are football. More than just authentic kits, we curate the essence of the beautiful game. From the hallowed grounds of the Premier League to the passionate pitches of Serie A, we bring you premium, licensed jerseys crafted with meticulous attention to detail. Our commitment extends beyond fabric and thread—we deliver the passion, heritage, and culture that define football's greatest clubs. With global shipping and an unwavering dedication to authenticity, Jerseology is where true supporters find their colors.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Section -->
+    <section class="category-section" id="collections">
+        <div class="category-grid">
+            <a href="index.html#shop" class="category-card" data-category="jerseys">
+                <div class="category-image">
+                    <img src="./images/Opening/Jerseys.png" alt="Jerseys">
+                </div>
+                <div class="category-overlay">
+                    <h3>JERSEYS</h3>
+                    <p>Match-day authentic</p>
+                </div>
+            </a>
+            <a href="tracksuits.html" class="category-card" data-category="tracksuits">
+                <div class="category-image">
+                    <img src="./images/Opening/track.jpg" alt="Track Suits">
+                </div>
+                <div class="category-overlay">
+                    <h3>TRACK SUITS</h3>
+                    <p>Training essentials</p>
+                </div>
+            </a>
+            <a href="retro.html" class="category-card" data-category="retro">
+                <div class="category-image">
+                    <img src="./images/Opening/retro.jpg" alt="Retro Kits">
+                </div>
+                <div class="category-overlay">
+                    <h3>RETRO</h3>
+                    <p>Classic heritage</p>
+                </div>
+            </a>
+            <a href="hoodies.html" class="category-card" data-category="hoodies">
+                <div class="category-image">
+                    <img src="./images/Opening/hoodie.webp" alt="Hoodies">
+                </div>
+                <div class="category-overlay">
+                    <h3>HOODIES</h3>
+                    <p>Streetwear culture</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Jersey Shop Section -->
+    <section class="shop-section" id="shop">
+        <div class="container">
+            <h2 class="section-title">Latest Kits</h2>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be dynamically loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Size Guide Section -->
+    <section class="size-guide-section" id="size-guide">
+        <div class="container">
+            <h2 class="section-title">Size Guide</h2>
+            <div class="size-guide-content">
+                <div class="size-guide-intro">
+                    <p>Find your perfect fit. All our jerseys follow standard football kit sizing. When in doubt, we recommend going one size up for a more relaxed fit.</p>
+                </div>
+                <div class="size-table-wrapper">
+                    <table class="size-table">
+                        <thead>
+                            <tr>
+                                <th>Size</th>
+                                <th>Chest (cm)</th>
+                                <th>Length (cm)</th>
+                                <th>Sleeve (cm)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>S</strong></td>
+                                <td>88-96</td>
+                                <td>69</td>
+                                <td>19</td>
+                            </tr>
+                            <tr>
+                                <td><strong>M</strong></td>
+                                <td>96-104</td>
+                                <td>72</td>
+                                <td>20</td>
+                            </tr>
+                            <tr>
+                                <td><strong>L</strong></td>
+                                <td>104-112</td>
+                                <td>75</td>
+                                <td>21</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XL</strong></td>
+                                <td>112-124</td>
+                                <td>78</td>
+                                <td>22</td>
+                            </tr>
+                            <tr>
+                                <td><strong>XXL</strong></td>
+                                <td>124-136</td>
+                                <td>81</td>
+                                <td>23</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f4878184849b8680b49e918687919b989b938dda979b99">[email&#160;protected]</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Hours</h4>
+                        <p>Mon - Fri: 9AM - 6PM EST</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>JERSEOLOGY</h3>
+                    <p>Premium football kits worldwide</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Shop</h4>
+                        <a href="#shop">All Jerseys</a>
+                        <a href="#collections">Collections</a>
+                        <a href="#size-guide">Size Guide</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="#contact">Contact</a>
+                        <a href="#">Shipping</a>
+                        <a href="#">Returns</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Follow</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jerseology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
